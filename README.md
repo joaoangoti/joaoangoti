@@ -1,16 +1,28 @@
-## Hi there 👋
+# Olá, eu sou o João Pedro 👋
 
-<!--
-**joaoangoti/joaoangoti** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de **Engenharia de Computação** na **Universidade de Brasília (UnB)**, com interesse em **sistemas embarcados** e desenvolvimento de software.
 
-Here are some ideas to get you started:
+## 🔧 Projetos
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [Monitor de Temperatura para Vacinas e Insulina](https://github.com/joaoangoti/monitor-temperatura-msp430)
+Sistema embarcado com **MSP430F5529** que monitora a temperatura de refrigeradores em dois canais, dispara alarme sonoro e visual fora da faixa de 2 °C a 8 °C e registra o histórico com data e hora.
+Firmware em C com acesso direto a registradores: aquisição por **Timer + ADC + DMA** sem uso da CPU, **RTC** com bateria, interface **UART** e operação em **baixo consumo (LPM3)**.
+
+`C` `MSP430` `Sistemas Embarcados` `ADC` `DMA` `UART`
+
+### [Sistema de Registro de Ocorrências](https://github.com/joaoangoti/ProjetoFinalTP2)
+Aplicação web desenvolvida em grupo com **Python e Django** na disciplina Técnicas de Programação 2.
+
+`Python` `Django` `Desenvolvimento Web`
+
+## 🛠️ Tecnologias
+
+**Linguagens:** C · Python
+**Embarcados:** MSP430 · Code Composer Studio
+**Web:** Django
+**Ferramentas:** Git · GitHub · Linux
+
+## 📫 Contato
+
+- LinkedIn: https://www.linkedin.com/in/jo%C3%A3o-pedro-angoti-1b25b63ab/
+- E-mail: joaopedroangoti@gmail.com
