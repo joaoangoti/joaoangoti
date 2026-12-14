@@ -1,6 +1,6 @@
 # Olá, eu sou o João Pedro 👋
 
-Estudante de **Engenharia de Computação** na **Universidade de Brasília (UnB)**, com interesse em **sistemas embarcados** e desenvolvimento de software.
+Estudante do quinto semestre de **Engenharia de Computação** na **Universidade de Brasília (UnB)**, com interesse em **sistemas embarcados** e desenvolvimento de software.
 
 ## 🔧 Projetos
 
